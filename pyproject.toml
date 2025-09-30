@@ -10,3 +10,11 @@ select = ["E", "F", "I", "UP", "B"]
 python_version = "3.12"
 strict = true
 ignore_missing_imports = true
+
+[project]
+name = "codex-sandbox"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+[project.scripts]
+hello-codex = "hello:main"
