@@ -1,3 +1,25 @@
+# Python
 .venv/
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
+
+# Тестыипокрытие
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Статикасборокдистрибутивы
+*.egg-info/
+dist/
+build/
+
+# Анализаторы
+.mypy_cache/
+.ruff_cache/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
