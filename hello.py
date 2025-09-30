@@ -13,6 +13,11 @@ def parse_args() -> argparse.Namespace:
         default="Codex",
         help="Name to greet (defaults to Codex).",
     )
+    parser.add_argument(
+        "--shout",
+        action="store_true",
+        help="Print the greeting in UPPERCASE.",
+    )
     return parser.parse_args()
 
 
@@ -22,7 +27,10 @@ def build_greeting(name: str) -> str:
 
 def main() -> None:
     args = parse_args()
-    print(build_greeting(args.name))
+    greeting = build_greeting(args.name)
+    if args.shout:
+        greeting = greeting.upper()
+    print(greeting)
 
 
 if __name__ == "__main__":
